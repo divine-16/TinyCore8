@@ -11,8 +11,8 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-TinyCore8 is an 8-bit educational CPU implemented in Verilog and integrated into the Tiny Tapeout framework.
 
+TinyCore8 is an 8-bit educational CPU implemented in Verilog and integrated into the Tiny Tapeout framework.
 The processor consists of the following hardware modules:
 
 - Program Counter (PC)
